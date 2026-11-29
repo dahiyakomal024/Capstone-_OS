@@ -1,0 +1,6 @@
+{
+  "name": "Multithreaded Job Processing System",
+  "description": "Operating Systems Capstone Project in Python and Streamlit demonstrating multithreading, shared job queues, mutex and semaphore synchronization, and single-threaded vs multithreaded performance analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
